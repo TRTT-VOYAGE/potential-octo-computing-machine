@@ -1,5 +1,6 @@
-# potential-octo-computing-machine
- A platform letting creators spin up fast, single-purpose web utilities (like travel, tax, or budget calculators) with zero ads, zero trackers, and transparent math.
+# Potential Octo Computing Machine
+
+A platform for creators to build fast, single-purpose web utilities—such as travel, tax, and budget calculators—with a focus on ad-free use, no tracking, and transparent calculations.
 
 ---
 
