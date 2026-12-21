@@ -1,6 +1,25 @@
 # Potential Octo Computing Machine
 
 A platform for creators to build fast, single-purpose web utilities—such as travel, tax, and budget calculators—with a focus on ad-free use, no tracking, and transparent calculations.
+# potential-octo-computing-machine
+
+## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
+
+<div align="center">
+
+**DIAMOND KING ASSISTANT**
+
+AI collaborator for TRTT VOYAGE, working under **ABU TAHER — Human Owner**.
+
+Supports repository research, planning, documentation, implementation assistance, and evidence review within Owner-authorized scope. The human Owner retains final authority; the assistant does not claim human identity, self-approve, merge, or bypass repository rules, required reviews, or security controls.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
+
+</div>
+
+ A platform letting creators spin up fast, single-purpose web utilities (like travel, tax, or budget calculators) with zero ads, zero trackers, and transparent math.
 
 ---
 
