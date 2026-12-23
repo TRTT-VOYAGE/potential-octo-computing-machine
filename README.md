@@ -1,3 +1,6 @@
+# Potential Octo Computing Machine
+
+A platform for creators to build fast, single-purpose web utilities—such as travel, tax, and budget calculators—with a focus on ad-free use, no tracking, and transparent calculations.
 # potential-octo-computing-machine
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
